@@ -1,79 +1,163 @@
+"use client";
+
 import { Instagram, Send } from "lucide-react";
+import Link from "next/link";
+import { useI18n } from "@/components/providers/I18nProvider";
 
 export default function Footer() {
-    return (
-        <footer className="border-t border-black/8 bg-[#ece7de]">
-            <div className="container-site py-16 md:py-20">
-                <div className="grid gap-12 md:grid-cols-[1.2fr_0.8fr_0.8fr]">
-                    <div>
-                        <h3 className="text-4xl font-medium tracking-tight text-[#111111] md:text-6xl">
-                            Flamingo Travel
-                        </h3>
+  const { lang, dict } = useI18n();
 
-                        <p className="mt-5 max-w-sm text-base leading-7 text-[#5f5a52] md:text-lg md:leading-8">
-                            Curated European journeys designed with calm, clarity, and
-                            attention to detail.
-                        </p>
-                    </div>
+  return (
+    <footer className="bg-[#ebe6de]">
+      <div className="container-site grid grid-cols-1 gap-16 px-0 py-20 md:grid-cols-4 md:gap-10 md:py-24">
+        <div className="md:col-span-1">
+          <Link
+            href={`/${lang}`}
+            className="font-headline text-[28px] tracking-[-0.03em] text-[#171717]"
+          >
+            {dict.common.agency}
+          </Link>
 
-                    <div>
-                        <h4 className="text-2xl font-medium text-[#111111]">Location</h4>
+          <p className="mt-6 max-w-[240px] text-sm leading-7 text-[#6b655d]">
+            {dict.footer.desc}
+          </p>
+        </div>
 
-                        <p className="mt-5 text-base leading-7 text-[#5f5a52] md:text-lg md:leading-8">
-                            Farabiy Street
-                            <br />
-                            Fergana, Uzbekistan
-                        </p>
-                    </div>
+        <div>
+          <h4 className="font-headline text-xl italic text-[#171717]">
+            {dict.footer.nav}
+          </h4>
 
-                    <div>
-                        <h4 className="text-2xl font-medium text-[#111111]">Contact</h4>
+          <ul className="mt-6 space-y-4">
+            <li>
+              <Link
+                href={`/${lang}/tours`}
+                className="text-[10px] uppercase tracking-[0.16em] text-[#6b655d] transition hover:text-[#171717]"
+              >
+                {dict.nav.tours}
+              </Link>
+            </li>
+            <li>
+              <Link
+                href={`/${lang}/flights`}
+                className="text-[10px] uppercase tracking-[0.16em] text-[#6b655d] transition hover:text-[#171717]"
+              >
+                {dict.nav.flights}
+              </Link>
+            </li>
+            <li>
+              <Link
+                href={`/${lang}/transfer`}
+                className="text-[10px] uppercase tracking-[0.16em] text-[#6b655d] transition hover:text-[#171717]"
+              >
+                {dict.nav.transfer}
+              </Link>
+            </li>
+            <li>
+              <Link
+                href={`/${lang}/news`}
+                className="text-[10px] uppercase tracking-[0.16em] text-[#6b655d] transition hover:text-[#171717]"
+              >
+                {dict.nav.news}
+              </Link>
+            </li>
+          </ul>
+        </div>
 
-                        <p className="mt-5 text-base leading-7 text-[#5f5a52] md:text-lg md:leading-8">
-                            hello@flamingotravel.com
-                            <br />
-                            +998 90 123 45 67
-                        </p>
+        <div>
+          <h4 className="font-headline text-xl italic text-[#171717]">
+            {dict.footer.company}
+          </h4>
 
-                        <div className="mt-6 flex flex-wrap gap-3">
-                            <a
-                                href="https://instagram.com/youragency"
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                className="inline-flex items-center gap-2 rounded-full border border-black/12 px-4 py-3 text-sm text-[#111111] transition hover:bg-black/5"
-                            >
-                                <Instagram size={16} />
-                                <span>Instagram</span>
-                            </a>
+          <ul className="mt-6 space-y-4">
+            <li>
+              <Link
+                href={`/${lang}/partners`}
+                className="text-[10px] uppercase tracking-[0.16em] text-[#6b655d] transition hover:text-[#171717]"
+              >
+                {dict.nav.partners}
+              </Link>
+            </li>
+            <li>
+              <Link
+                href={`/${lang}/about`}
+                className="text-[10px] uppercase tracking-[0.16em] text-[#6b655d] transition hover:text-[#171717]"
+              >
+                {dict.nav.about}
+              </Link>
+            </li>
+            <li>
+              <Link
+                href={`/${lang}/contacts`}
+                className="text-[10px] uppercase tracking-[0.16em] text-[#6b655d] transition hover:text-[#171717]"
+              >
+                {dict.nav.contacts}
+              </Link>
+            </li>
+            <li>
+              <Link
+                href={`/${lang}/privacy`}
+                className="text-[10px] uppercase tracking-[0.16em] text-[#6b655d] transition hover:text-[#171717]"
+              >
+                {dict.nav.privacy}
+              </Link>
+            </li>
+          </ul>
+        </div>
 
-                            <a
-                                href="https://t.me/youragency"
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                className="inline-flex items-center gap-2 rounded-full border border-black/12 px-4 py-3 text-sm text-[#111111] transition hover:bg-black/5"
-                            >
-                                <Send size={16} />
-                                <span>Telegram</span>
-                            </a>
-                        </div>
-                    </div>
-                </div>
+        <div>
+          <h4 className="font-headline text-xl italic text-[#171717]">
+            {dict.footer.connect}
+          </h4>
 
-                <div className="mt-14 border-t border-black/8 pt-6 md:mt-16 md:pt-8">
-                    <div className="flex flex-col gap-3 text-sm text-[#6b675f] md:flex-row md:items-center md:justify-between">
-                        <p>© 2026 Flamingo Travel. All rights reserved.</p>
+          <p className="mt-6 max-w-[260px] text-xs leading-6 text-[#6b655d]">
+            {dict.footer.newsletter}
+          </p>
 
-                        <div className="flex items-center gap-5">
-                            <a href="/privacy" className="transition hover:text-[#111111]">
-                                Privacy Policy
-                            </a>
-                            <a href="/terms" className="transition hover:text-[#111111]">
-                                Terms
-                            </a>
-                        </div>
-                    </div>
-                </div>
+          <div className="mt-8">
+            <div className="relative border-b border-black/15 pb-2">
+              <input
+                type="email"
+                placeholder="Email"
+                className="w-full border-0 bg-transparent pr-10 text-sm text-[#171717] outline-none placeholder:text-[#908980]"
+              />
+              <button
+                type="button"
+                className="absolute right-0 top-1/2 -translate-y-1/2 text-[#171717]"
+                aria-label="Submit"
+              >
+                →
+              </button>
             </div>
-        </footer>
-    );
+          </div>
+
+          <div className="mt-8 flex items-center gap-4">
+            <a
+              href="https://instagram.com/youragency"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-[#6b655d] transition hover:text-[#171717]"
+              aria-label="Instagram"
+            >
+              <Instagram size={16} />
+            </a>
+
+            <a
+              href="https://t.me/youragency"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-[#6b655d] transition hover:text-[#171717]"
+              aria-label="Telegram"
+            >
+              <Send size={16} />
+            </a>
+          </div>
+
+          <p className="mt-10 text-[10px] uppercase tracking-[0.16em] text-[#6b655d]">
+            {dict.footer.rights}
+          </p>
+        </div>
+      </div>
+    </footer>
+  );
 }

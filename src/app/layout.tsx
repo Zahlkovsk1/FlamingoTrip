@@ -1,25 +1,25 @@
-import type { Metadata } from "next";
-import { Manrope } from "next/font/google";
 import "./globals.css";
+import { Cormorant_Garamond, Inter } from "next/font/google";
 
-const manrope = Manrope({
-  subsets: ["latin"],
-  variable: "--font-manrope",
+const cormorant = Cormorant_Garamond({
+  subsets: ["latin", "cyrillic"],
+  weight: ["400", "500", "600"],
+  variable: "--font-headline",
 });
 
-export const metadata: Metadata = {
-  title: "Flamingo Travel",
-  description: "Luxury European travel planning from Uzbekistan.",
-};
+const inter = Inter({
+  subsets: ["latin", "cyrillic"],
+  variable: "--font-body",
+});
 
 export default function RootLayout({
   children,
-}: Readonly<{
+}: {
   children: React.ReactNode;
-}>) {
+}) {
   return (
-    <html lang="en">
-      <body className={`${manrope.variable} antialiased`}>
+    <html lang="ru" className={`${cormorant.variable} ${inter.variable}`}>
+      <body className="bg-[#f7f3ec] text-[#171717] antialiased">
         {children}
       </body>
     </html>

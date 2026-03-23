@@ -1,0 +1,151 @@
+{
+  "common": {
+    "agency": "Flamingo Trip",
+    "book": "Book",
+    "request": "Submit request",
+    "readMore": "Read Mode",
+    "all": "All Tours",
+    "foreign": "International Tours"
+  },
+  "nav": {
+    "home": "Home",
+    "tours": "Tours",
+    "flights": "Flights",
+    "transfer": "Transfers",
+    "news": "Journal",
+    "partners": "Partners",
+    "about": "About Us",
+    "contacts": "Contact",
+    "privacy": "Privacy Policy"
+  },
+  "hero": {
+    "sub": "since 2026 / private itineraries",
+    "title1": "Rare journeys for",
+    "title2": "the curated soul.",
+    "desc1": "Bespoke international journeys shaped with quiet precision."
+  },
+  "about": {
+    "eyebrow": "the philosophy",
+    "title": "We believe travel should be felt, not just seen.",
+    "p1": "Travel isn’t about checklists; it’s about context. We design itineraries that balance intentional discovery with necessary pauses. It’s the difference between seeing a monument and understanding the city built around it.",
+    "p2": "Our approach is rooted in profound local knowledge, securing the rooms with the right light, the tables with the right view, and the guides who know what to leave unsaid.",
+    "btn": "Learn more"
+  },
+  "featured": {
+    "eyebrow": "Selected journeys",
+    "title": "A portfolio of places we know intimately.",
+    "btn": "View all destinations"
+  },
+  "manifesto": {
+    "text": "“True luxury isn’t excess. It is space, time, and the rare privilege of an unscripted moment.”",
+    "author": "Flamingo Trip"
+  },
+  "journal": {
+    "eyebrow": "The journal",
+    "title": "Notes from the road, observations on culture, and stories that outlive the return flight.",
+    "btn": "Read the journal",
+    "membership": {
+      "eyebrow": "the collective",
+      "title": "Membership",
+      "desc": "For our most frequent travelers, we offer an unlisted tier of access. Private sourcing, ungoogleable recommendations, and priority booking for properties that never appear on the open market.",
+      "btn": "Inquire about membership"
+    }
+  },
+  "contact": {
+    "eyebrow": "begin the conversation",
+    "title": "Tell us where your mind is traveling.",
+    "desc1": "We accept a limited number of new clients each season to ensure our standards of uncompromised attention.",
+    "desc2": "Please share your preliminary thoughts below. Our team will review your inquiry and schedule a consultation.",
+    "form": {
+      "firstName": "First Name",
+      "lastName": "Last Name",
+      "email": "Email",
+      "phone": "Phone / Telegram / WhatsApp",
+      "message": "Message",
+      "submit": "Submit inquiry"
+    }
+  },
+  "footer": {
+    "desc": "A travel agency curating bespoke global journeys with precision and passion.",
+    "nav": "Navigation",
+    "company": "Company",
+    "connect": "Connect",
+    "newsletter": "Join our newsletter for updates, seasonal offers, and new destinations.",
+    "rights": "© 2026 Flamingo Trip"
+  },
+  "toursPage": {
+    "eyebrow": "Discover the World",
+    "title": "Our Tours",
+    "desc": "Carefully selected destinations, proven hotels, and attention to every detail — from flights to transfers."
+  },
+  "tourDetail": {
+    "descTitle": "Tour Description",
+    "includedTitle": "What's Included",
+    "routeTitle": "Itinerary Route",
+    "hotelsTitle": "Hotels",
+    "extrasTitle": "Extras",
+    "treatmentTitle": "Treatment Focus",
+    "giftsTitle": "Complimentary Excursions",
+    "ctaEyebrow": "Ready to travel?",
+    "ctaTitle": "Contact us to book your journey"
+  },
+  "flightsPage": {
+    "eyebrow": "Air Travel",
+    "title": "Flights",
+    "desc1": "We will find the optimal flights at the best prices for your journey. Direct and connecting flights from Tashkent to anywhere in the world.",
+    "desc2": "Working with leading airlines: Fly One, Centrum Air, Uzbekistan Airways, and others. We assist with booking, modifications, and refunds.",
+    "btn": "Request tickets",
+    "stat1": "Destinations",
+    "stat2": "Support",
+    "stat3": "Prices"
+  },
+  "transferPage": {
+    "eyebrow": "Comfort & Convenience",
+    "title": "Transfers",
+    "desc1": "We organize comfortable transfers from the airport to the hotel and back. Welcoming with a name sign, assisting with luggage, and ensuring punctuality.",
+    "desc2": "Private and group transfers in comfortable vehicles. Available across all our destinations — Turkey, Georgia, Vietnam, Thailand, and more.",
+    "btn": "Book transfer",
+    "card1Title": "Airport — Hotel",
+    "card1Desc": "Seamless pickup upon arrival and comfortable drive directly to your hotel.",
+    "card2Title": "Intercity Routes",
+    "card2Desc": "Transfers between cities: Istanbul — Cappadocia, Tbilisi — Batumi, and others."
+  },
+  "newsPage": {
+    "eyebrow": "Our journal",
+    "title": "News",
+    "desc": "Latest updates, destination reviews, and useful tips for travelers."
+  },
+  "partnersPage": {
+    "eyebrow": "Reliability & Quality",
+    "title": "Our Partners",
+    "desc": "We partner with leading airlines and hospitality chains to guarantee the highest level of service for every journey."
+  },
+  "aboutPage": {
+    "eyebrow": "Our Story",
+    "title": "About Us",
+    "desc1": "Flamingo Trip is a travel agency from Fergana, specializing in bespoke international tours with a focus on details.",
+    "desc2": "We meticulously select routes, personally verify hotels, and provide full-circle support — from booking flights to organizing transfers and excursions.",
+    "desc3": "Our mission is to make travel not just a trip, but an unforgettable impression.",
+    "valEyebrow": "Our Values",
+    "val1Title": "Care",
+    "val1Desc": "Attention to detail at every stage — from flight selection to the quality of pillows in the room.",
+    "val2Title": "Experience",
+    "val2Desc": "Years of experience with international destinations and trusted partners.",
+    "val3Title": "Honesty",
+    "val3Desc": "Transparent pricing, honest descriptions, and no hidden fees.",
+    "val4Title": "Comfort",
+    "val4Desc": "You won't worry about logistics — just enjoy your vacation.",
+    "locEyebrow": "Where to find us",
+    "locTitle": "Fergana, Uzbekistan",
+    "locDesc": "Farabiy Street. We welcome guests by appointment and are always happy to help plan your next journey."
+  },
+  "contactsPage": {
+    "eyebrow": "Get in touch",
+    "title": "Contact",
+    "desc": "Ready for a journey or have a question? Write to us, and we will tailor the perfect tour for you.",
+    "lblEmail": "Email",
+    "lblPhone": "Phone",
+    "lblAddress": "Address",
+    "addressVal": "Farabiy Street<br />Fergana, Uzbekistan"
+  }
+}
