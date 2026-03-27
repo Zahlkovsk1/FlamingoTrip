@@ -8,11 +8,16 @@ export default function RootPage() {
 
   useEffect(() => {
     // Basic detection logic (defaults to ru)
-    const browserLang = navigator.language.startsWith("ru") ? "ru" : "en";
+    let initialLang = "ru";
+    if (navigator.language.startsWith("uz")) {
+      initialLang = "uz";
+    } else if (navigator.language.startsWith("en")) {
+      initialLang = "en";
+    }
     
     // In our case we can just redirect to the default (Russian)
-    // or respect the browser language. Let's redirect to /ru to preserve default state.
-    router.replace("/ru");
+    // or respect the browser language.
+    router.replace(`/${initialLang}`);
   }, [router]);
 
   return (

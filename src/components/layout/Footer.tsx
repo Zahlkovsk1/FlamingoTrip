@@ -158,6 +158,27 @@ export default function Footer() {
           </p>
         </div>
       </div>
+
+      {/* Payment methods bar */}
+      <div className="border-t border-black/10">
+        <div className="container-site flex flex-wrap items-center gap-4 py-5">
+          <span className="text-[10px] uppercase tracking-[0.16em] text-[#6b655d]">
+            {dict.footer.payment}
+          </span>
+          <div className="flex items-center gap-3">
+            <img
+              src="/Uzcard.png"
+              alt="UzCard"
+              className="h-7 w-auto opacity-80 transition hover:opacity-100"
+            />
+            <img
+              src="/humo.png"
+              alt="Humo"
+              className="h-7 w-auto opacity-80 transition hover:opacity-100"
+            />
+          </div>
+        </div>
+      </div>
     </footer>
   );
 }

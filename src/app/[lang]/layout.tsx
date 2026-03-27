@@ -3,7 +3,7 @@ import { I18nProvider } from "@/components/providers/I18nProvider";
 import { notFound } from "next/navigation";
 
 export function generateStaticParams() {
-  return [{ lang: "ru" }, { lang: "en" }];
+  return [{ lang: "ru" }, { lang: "en" }, { lang: "uz" }];
 }
 
 export default async function LangLayout({
@@ -14,7 +14,7 @@ export default async function LangLayout({
   params: Promise<{ lang: string }>;
 }) {
   const { lang } = await params;
-  if (lang !== "ru" && lang !== "en") return notFound();
+  if (lang !== "ru" && lang !== "en" && lang !== "uz") return notFound();
 
   const dict = await getDictionary(lang as Locale);
 

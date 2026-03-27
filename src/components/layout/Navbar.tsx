@@ -35,14 +35,12 @@ export default function Navbar() {
     { href: `/${lang}/contacts`, label: dict.nav.contacts },
   ];
 
-  const switchLangHref = () => {
+  const getLangHref = (targetLang: string) => {
     const currentPath = pathname || `/${lang}`;
-    // Replace the opening /ru or /en with the other language
-    const otherLang = lang === "ru" ? "en" : "ru";
     if (currentPath.startsWith(`/${lang}`)) {
-      return currentPath.replace(`/${lang}`, `/${otherLang}`);
+      return currentPath.replace(`/${lang}`, `/${targetLang}`);
     }
-    return `/${otherLang}`;
+    return `/${targetLang}`;
   };
 
   return (
@@ -81,12 +79,21 @@ export default function Navbar() {
 
           <div className="flex items-center gap-4">
             {/* Language Switcher */}
-            <Link
-              href={switchLangHref()}
-              className="text-[12px] font-medium tracking-[0.1em] text-[#6b655d] hover:text-[#171717] transition"
-            >
-              {lang === "ru" ? "EN" : "RU"}
-            </Link>
+            <div className="flex items-center gap-3">
+              {["ru", "en", "uz"].map((l) => (
+                <Link
+                  key={l}
+                  href={getLangHref(l)}
+                  className={`text-[11px] font-medium tracking-[0.1em] transition ${
+                    lang === l
+                      ? "text-[#111111] pointer-events-none"
+                      : "text-[#6b655d] hover:text-[#111111]"
+                  }`}
+                >
+                  {l.toUpperCase()}
+                </Link>
+              ))}
+            </div>
 
             <Link href={`/${lang}/contacts`} className="btn-primary hidden sm:inline-flex">
               {dict.common.book}
@@ -147,13 +154,26 @@ export default function Navbar() {
               {dict.common.request}
             </Link>
             
-            <Link
-              href={switchLangHref()}
-              onClick={() => setMenuOpen(false)}
-              className="px-4 py-3 border border-black/15 text-[12px] uppercase font-medium tracking-[0.16em]"
-            >
-              {lang === "ru" ? "English" : "Русский"}
-            </Link>
+            <div className="flex flex-wrap gap-2">
+              {[
+                { code: "ru", label: "Русский" },
+                { code: "en", label: "English" },
+                { code: "uz", label: "O'zbekcha" },
+              ].map((l) => (
+                <Link
+                  key={l.code}
+                  href={getLangHref(l.code)}
+                  onClick={() => setMenuOpen(false)}
+                  className={`px-4 py-3 border text-[12px] uppercase font-medium tracking-[0.16em] transition ${
+                    lang === l.code
+                      ? "bg-[#171717] text-[#f7f3ec] border-[#171717]"
+                      : "border-black/15 text-[#6b655d]"
+                  }`}
+                >
+                  {l.label}
+                </Link>
+              ))}
+            </div>
           </div>
         </nav>
       </div>

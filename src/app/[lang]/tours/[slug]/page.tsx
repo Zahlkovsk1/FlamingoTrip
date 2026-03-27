@@ -8,8 +8,9 @@ import Link from "next/link";
 export function generateStaticParams() {
   const params: { lang: string; slug: string }[] = [];
   tours.forEach((tour) => {
-    params.push({ lang: "ru", slug: tour.slug });
-    params.push({ lang: "en", slug: tour.slug });
+    ["ru", "en", "uz"].forEach((lang) => {
+      params.push({ lang, slug: tour.slug });
+    });
   });
   return params;
 }

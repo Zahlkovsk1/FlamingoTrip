@@ -44,22 +44,7 @@ export default function Journal() {
               </div>
             </div>
 
-            <div className="mt-16 border-t border-black/10 pt-8 md:mt-0">
-              <span className="text-[10px] uppercase tracking-[0.16em] text-[#6b655d]">
-                {dict.journal.membership.eyebrow}
-              </span>
-              <h3 className="font-headline mt-4 text-[24px] tracking-[-0.02em] text-[#171717]">
-                {dict.journal.membership.title}
-              </h3>
-              <p className="mt-4 text-sm leading-6 text-[#6b655d]">
-                {dict.journal.membership.desc}
-              </p>
-              <div className="mt-6">
-                <Link href={`/${lang}/contacts`} className="text-[11px] uppercase tracking-[0.16em] text-[#171717] underline underline-offset-4 transition hover:opacity-70">
-                  {dict.journal.membership.btn}
-                </Link>
-              </div>
-            </div>
+
           </div>
         </div>
       </div>

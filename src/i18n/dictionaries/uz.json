@@ -1,0 +1,146 @@
+{
+  "common": {
+    "agency": "Flamingo Trip",
+    "book": "Buyurtma",
+    "request": "So'rov qoldirish",
+    "readMore": "Batafsil",
+    "all": "Barcha turlar",
+    "foreign": "Xorijiy turlar"
+  },
+  "nav": {
+    "home": "Bosh sahifa",
+    "tours": "Turlar",
+    "flights": "Aviachiptalar",
+    "transfer": "Transfer",
+    "news": "Yangiliklar",
+    "partners": "Hamkorlar",
+    "about": "Biz haqimizda",
+    "contacts": "Aloqa",
+    "privacy": "Maxfiylik siyosati"
+  },
+  "hero": {
+    "sub": "2020-YILDAN BERI",
+    "title1": "sizning tur agentingiz",
+    "title2": "butun dunyo bo'ylab",
+    "desc1": "Xalqaro darajadagi noyob yo'nalishlar, mukammal aniqlik bilan yaratilgan."
+  },
+  "about": {
+    "eyebrow": "falsafa",
+    "title": "Biz sayohatni shunchaki ko'rish emas, balki his qilish kerak deb hisoblaymiz.",
+    "p1": "Sayohat bu shunchaki ro'yxat emas, bu mazmun. Biz kashfiyotlar va zarur tanaffuslar o'rtasidagi muvozanatni saqlaydigan marshrutlarni loyihalashtiramiz. Bu shunchaki yodgorlikni ko'rish va uni o'rab turgan shaharni tushunish o'rtasidagi farqdir.",
+    "p2": "Bizning yondashuvimiz chuqur mahalliy bilimga asoslangan: to'g'ri yoritilgan xonalar, chiroyli manzarali stollar va nimanidir aytmay qoldirishni biladigan gidlar.",
+    "btn": "Batafsil ma'lumot"
+  },
+  "featured": {
+    "eyebrow": "TANLANGAN YO'NALISHLAR",
+    "title": "Biz chuqur biladigan joylar portfolioga ega.",
+    "btn": "Barcha yo'nalishlar"
+  },
+  "manifesto": {
+    "text": "“Haqiqiy hashamat bu ortiqchalik emas. Bu bo'shliq, vaqt va yozilmagan lahzalarning nodir imtiyozidir.”",
+    "author": "Flamingo Trip"
+  },
+  "journal": {
+    "eyebrow": "Jurnal",
+    "title": "Yo'l xotiralari, madaniyat haqidagi kuzatishlar va xotirada qoladigan hikoyalar.",
+    "btn": "Jurnalni o'qish"
+  },
+  "contact": {
+    "eyebrow": "SUHBATNI BOSHLANG",
+    "title": "Zehningiz qayerga sayohat qilayotganini aytib bering.",
+    "desc1": "Har mavsumda biz benuqson e'tiborni kafolatlash uchun cheklangan miqdordagi yangi mijozlarni qabul qilamiz.",
+    "desc2": "Iltimos, dastlabki fikrlaringizni quyida qoldiring. Bizning jamoamiz so'rovingizni ko'rib chiqadi va maslahat uchrashuvini belgilaydi.",
+    "form": {
+      "firstName": "Ism",
+      "lastName": "Familiya",
+      "email": "Email",
+      "phone": "Telefon / Telegram / WhatsApp",
+      "message": "Xabar",
+      "submit": "So'rov yuborish"
+    }
+  },
+  "footer": {
+    "desc": "Butun dunyo bo'ylab puxta o'ylangan sayohatlar uchun turistik agentlik.",
+    "nav": "Navigatsiya",
+    "company": "Kompaniya",
+    "connect": "Bog'lanish",
+    "newsletter": "Yangilanishlarimiz, mavsumiy takliflar va yangi yo'nalishlarimizga obuna bo'ling.",
+    "rights": "© 2026 Flamingo Trip",
+    "payment": "To'lov turlari"
+  },
+  "toursPage": {
+    "eyebrow": "Dunyo bo'ylab kashf eting",
+    "title": "Bizning turlarimiz",
+    "desc": "Ehtiyotkorlik bilan tanlangan yo'nalishlar, sinovdan o'tgan mehmonxonalar va har bir detalga e'tibor — parvozdan tortib transfergacha."
+  },
+  "tourDetail": {
+    "descTitle": "Tur tavsifi",
+    "includedTitle": "Tur ichiga nimalar kiradi",
+    "routeTitle": "Tur marshruti",
+    "hotelsTitle": "Mehmonxonalar",
+    "extrasTitle": "Qo'shimcha",
+    "treatmentTitle": "Davolanish kimga mos keladi",
+    "giftsTitle": "Sovg'a sifatida ekskursiyalar",
+    "ctaEyebrow": "Sayohatga tayyormisiz?",
+    "ctaTitle": "Band qilish uchun biz bilan bog'laning"
+  },
+  "flightsPage": {
+    "eyebrow": "Aviaparvozlar",
+    "title": "Aviachiptalar",
+    "desc1": "Biz sizning sayohatingiz uchun eng yaxshi narxlarda qulay reyslarni tanlaymiz. Toshkentdan dunyoning istalgan nuqtasiga to'g'ridan-to'g'ri va bog'lovchi reyslar.",
+    "desc2": "Etakchi aviakompaniyalar bilan ishlaymiz: Fly One, Centrum Air, Uzbekistan Airways va boshqalar. Rasmiylashtirish, o'zgartirish va chiptalarni qaytarishda yordam beramiz.",
+    "btn": "Chipta so'rash",
+    "stat1": "Yo'nalishlar",
+    "stat2": "Qo'llab-quvvatlash",
+    "stat3": "Narxlar"
+  },
+  "transferPage": {
+    "eyebrow": "Qulaylik va osonlik",
+    "title": "Transfer",
+    "desc1": "Aeroportdan mehmonxonagacha va orqaga qulay transferlarni tashkil qilamiz. Ism yozilgan tablichka bilan kutib olamiz, yuklarga yordam beramiz, punktuallikni ta'minlaymiz.",
+    "desc2": "Qulay avtomobillarda individual va guruh transferlari. Bizning barcha yo'nalishlarimizda mavjud — Turkiya, Gruziya, Vyetnam, Tailand va boshqalar.",
+    "btn": "Transferga buyurtma berish",
+    "card1Title": "Aeroport — Mehmonxona",
+    "card1Desc": "Sizni kutib olamiz va mehmonxonagacha maksimal qulaylik bilan yetkazib qo'yamiz.",
+    "card2Title": "Shaharlararo",
+    "card2Desc": "Shaharlar orasidagi transferlar: Istanbul — Kapadokiya, Tbilisi — Batumi va boshqa marshrutlar."
+  },
+  "newsPage": {
+    "eyebrow": "Bizning jurnalimiz",
+    "title": "Yangiliklar",
+    "desc": "Dolzarb yangiliklar, yo'nalishlar bo'yicha sharhlar va sayohatchilar uchun foyali maslahatlar."
+  },
+  "partnersPage": {
+    "eyebrow": "Ishonchlilik va sifat",
+    "title": "Bizning hamkorlarimiz",
+    "desc": "Biz har bir sayohat uchun eng yuqori darajadagi xizmatni kafolatlash maqsadida etakchi aviakompaniyalar va mehmonxona tarmoqlari bilan hamkorlik qilamiz."
+  },
+  "aboutPage": {
+    "eyebrow": "Bizning tariximiz",
+    "title": "Biz haqimizda",
+    "desc1": "Flamingo Trip — Farg'onadagi har bir detalga e'tibor beradigan xorijiy turlarni tashkil etishga ixtisoslashgan turoperator.",
+    "desc2": "Biz marshrutlarni sinchiklab tanlaymiz, mehmonxonalarni shaxsan tekshiramiz va aviachiptalarni tanlashdan tortib transferlar va ekskursiyalarni tashkil etishgacha to'liq hamrohlikni ta'minlaymiz.",
+    "desc3": "Bizning vazifamiz — sayohatni nafaqat safar, balki uzoq vaqt esda qoladigan taassurotga aylantirishdir.",
+    "valEyebrow": "Bizning qadriyatlarimiz",
+    "val1Title": "G'amxo'rlik",
+    "val1Desc": "Sayohatning har bir bosqichida detallarga e'tibor — reys tanlashdan tortib xonadagi yostiqlar sifatigacha.",
+    "val2Title": "Tajriba",
+    "val2Desc": "Xorijiy yo'nalishlar va ishonchli hamkorlar bilan ko'p yillik ish tajribasi.",
+    "val3Title": "Halollik",
+    "val3Desc": "Shaffof narxlar, halol tavsiflar va hech qanday yashirin to'lovlar yo'q.",
+    "val4Title": "Qulaylik",
+    "val4Desc": "Biz bilan siz logistika haqida o'ylamaysiz — faqat dam olishdan zavqlanasiz.",
+    "locEyebrow": "Bizni qayerdan topish mumkin",
+    "locTitle": "Farg'ona, O'zbekiston",
+    "locDesc": "Farg'ona shahri, Farovonlik ko'chasi, 58-uy"
+  },
+  "contactsPage": {
+    "eyebrow": "Biz bilan bog'laning",
+    "title": "Kontaktlar",
+    "desc": "Sayohatga tayyormisiz yoki savollaringiz bormi? Bizga yozing va biz siz uchun mukammal turni tanlaymiz.",
+    "lblEmail": "Email",
+    "lblPhone": "Telefon",
+    "lblAddress": "Manzil",
+    "addressVal": "O'zbekiston Respublikasi, Farg'ona viloyati, Farg'ona shahri, Farovonlik ko'chasi, 58-uy"
+  }
+}

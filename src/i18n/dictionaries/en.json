@@ -20,8 +20,8 @@
   },
   "hero": {
     "sub": "since 2026 / private itineraries",
-    "title1": "Rare journeys for",
-    "title2": "the curated soul.",
+    "title1": "Your travel agent",
+    "title2": "around the world.",
     "desc1": "Bespoke international journeys shaped with quiet precision."
   },
   "about": {
@@ -43,13 +43,7 @@
   "journal": {
     "eyebrow": "The journal",
     "title": "Notes from the road, observations on culture, and stories that outlive the return flight.",
-    "btn": "Read the journal",
-    "membership": {
-      "eyebrow": "the collective",
-      "title": "Membership",
-      "desc": "For our most frequent travelers, we offer an unlisted tier of access. Private sourcing, ungoogleable recommendations, and priority booking for properties that never appear on the open market.",
-      "btn": "Inquire about membership"
-    }
+    "btn": "Read the journal"
   },
   "contact": {
     "eyebrow": "begin the conversation",
@@ -71,7 +65,8 @@
     "company": "Company",
     "connect": "Connect",
     "newsletter": "Join our newsletter for updates, seasonal offers, and new destinations.",
-    "rights": "© 2026 Flamingo Trip"
+    "rights": "© 2026 Flamingo Trip",
+    "payment": "We accept"
   },
   "toursPage": {
     "eyebrow": "Discover the World",

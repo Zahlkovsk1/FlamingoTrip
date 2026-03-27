@@ -36,10 +36,10 @@ export default function ContactsPage() {
                     {d.lblEmail}
                   </h3>
                   <a
-                    href="mailto:contact@flamingotrip.uz"
+                    href="mailto:info@flamingotrip.uz"
                     className="mt-4 block text-sm text-[#6b655d] transition hover:text-[#171717]"
                   >
-                    contact@flamingotrip.uz
+                    info@flamingotrip.uz
                   </a>
                 </div>
 
@@ -51,7 +51,7 @@ export default function ContactsPage() {
                     href="tel:+998123456789"
                     className="mt-4 block text-sm text-[#6b655d] transition hover:text-[#171717]"
                   >
-                    +998 XX XXX XX XX
+                    +998-91-744-10-01
                   </a>
                 </div>
 

@@ -1,11 +1,13 @@
 export interface LocalizedString {
   ru: string;
   en: string;
+  uz: string;
 }
 
 export interface LocalizedArray {
   ru: string[];
   en: string[];
+  uz: string[];
 }
 
 export interface Tour {
@@ -27,16 +29,16 @@ export interface Tour {
 export const tours: Tour[] = [
   {
     slug: "bodrum-turkey",
-    title: { ru: "Бодрум, Турция", en: "Bodrum, Turkey" },
-    country: { ru: "Турция", en: "Turkey" },
+    title: { ru: "Бодрум, Турция", en: "Bodrum, Turkey", uz: "Bodrum, Turkiya" },
+    country: { ru: "Турция", en: "Turkey", uz: "Turkiya" },
     price: "от 632$ / from $632",
-    nights: { ru: "7 ночей", en: "7 nights" },
-    days: { ru: "8 дней", en: "8 days" },
-    image:
-      "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1200&q=80",
+    nights: { ru: "7 ночей", en: "7 nights", uz: "7 tun" },
+    days: { ru: "8 дней", en: "8 days", uz: "8 kun" },
+    image: "/бодрум.jpg",
     description: {
       ru: "Бронируйте туры в Бодрум с перелетом через Измир. Рейс Ташкент-Измир + трансфер до Бодрума. Максимальная экономия и отдых мечты гарантированы.",
       en: "Book tours to Bodrum with a flight via Izmir. Tashkent-Izmir flight + transfer to Bodrum. Maximum savings and a dream vacation guaranteed.",
+      uz: "Izmir orqali parvoz bilan Bodrumga turlarni band qiling. Toshkent-Izmir reysi + Bodrumgacha transfer. Maksimal tejash va orzuingizdagi dam olish kafolatlanadi.",
     },
     included: {
       ru: [
@@ -50,6 +52,12 @@ export const tours: Tour[] = [
         "Accommodation",
         "Transfers",
         "Medical insurance",
+      ],
+      uz: [
+        "Toshkent-Izmir-Toshkent aviachiptasi (Fly One)",
+        "Yashash",
+        "Transferlar",
+        "Tibbiy sug'urta",
       ],
     },
     hotels: {
@@ -68,6 +76,20 @@ export const tours: Tour[] = [
         "BAIA BODRUM 5*",
       ],
       en: [
+        "SIESTA BEACH HOTEL 3*",
+        "ROSEIRA BEACH RESORT 4*",
+        "BENDIS BEACH HOTEL 4*",
+        "CINAR BOUTIQUE HOTEL Boutique",
+        "CACTUS FLEUR BEACH CLUB 4*",
+        "MY ELLA BODRUM RESORT & SPA 5*",
+        "MANDARIN RESORT 5*",
+        "LA QUINTA BY WYNDHAM BODRUM 5*",
+        "DELTA HOTEL BY MARRIOTT BODRUM 5*",
+        "YASMIN BODRUM RESORT 5*",
+        "KEFALUKA RESORT 5*",
+        "BAIA BODRUM 5*",
+      ],
+      uz: [
         "SIESTA BEACH HOTEL 3*",
         "ROSEIRA BEACH RESORT 4*",
         "BENDIS BEACH HOTEL 4*",
@@ -86,16 +108,16 @@ export const tours: Tour[] = [
   },
   {
     slug: "wonders-of-turkey",
-    title: { ru: "Чудеса Турции", en: "Wonders of Turkey" },
-    country: { ru: "Турция", en: "Turkey" },
+    title: { ru: "Чудеса Турции", en: "Wonders of Turkey", uz: "Turkiya mo'jizalari" },
+    country: { ru: "Турция", en: "Turkey", uz: "Turkiya" },
     price: "от 732$ / from $732",
-    nights: { ru: "7 ночей", en: "7 nights" },
-    days: { ru: "8 дней", en: "8 days" },
-    image:
-      "https://images.unsplash.com/photo-1524231757912-21f4fe3a7200?auto=format&fit=crop&w=1200&q=80",
+    nights: { ru: "7 ночей", en: "7 nights", uz: "7 tun" },
+    days: { ru: "8 дней", en: "8 days", uz: "8 kun" },
+    image: "/istambul.jpg",
     description: {
       ru: "Экскурсионный тур «Чудеса Турции» — вас ждут море эмоций и незабываемые впечатления. Возможность посетить самые красивые города Турции — и всё это за одну поездку.",
       en: "Excursion tour 'Wonders of Turkey' — an ocean of emotions and unforgettable impressions await you. An opportunity to visit the most beautiful cities of Turkey in one trip.",
+      uz: "«Turkiya mo'jizalari» ekskursiya turi — sizni unutilmas taassurotlar va hayajonli lahzalar kutmoqda. Turkiyaning eng go'zal shaharlarini bir safarda ko'rish imkoniyati.",
     },
     included: {
       ru: [
@@ -114,6 +136,14 @@ export const tours: Tour[] = [
         "Medical insurance",
         "Sightseeing tours",
       ],
+      uz: [
+        "Toshkent-Istanbul-Toshkent aviachiptasi (Centrum Air)",
+        "Marshrut bo'ylab transferlar",
+        "Barcha shaharlarda HB va Istanbulda BB ovqatlanish",
+        "Yashash",
+        "Tibbiy sug'urta",
+        "Ekskursiyalar",
+      ],
     },
     route: {
       ru: [
@@ -128,22 +158,28 @@ export const tours: Tour[] = [
         "Pamukkale — 2 nights",
         "Istanbul — 1 night",
       ],
+      uz: [
+        "Istanbul — 2 tun",
+        "Kapadokiya — 2 tun",
+        "Pamukkale — 2 tun",
+        "Istanbul — 1 tun",
+      ],
     },
-    hotels: { ru: [], en: [] },
+    hotels: { ru: [], en: [], uz: [] },
     category: "foreign",
   },
   {
     slug: "borjomi-georgia",
-    title: { ru: "Боржоми, Грузия", en: "Borjomi, Georgia" },
-    country: { ru: "Грузия", en: "Georgia" },
+    title: { ru: "Боржоми, Грузия", en: "Borjomi, Georgia", uz: "Borjomi, Gruziya" },
+    country: { ru: "Грузия", en: "Georgia", uz: "Gruziya" },
     price: "от 1032$ / from $1032",
-    nights: { ru: "7 ночей", en: "7 nights" },
-    days: { ru: "8 дней", en: "8 days" },
-    image:
-      "https://images.unsplash.com/photo-1527838832700-5059252407fa?auto=format&fit=crop&w=1200&q=80",
+    nights: { ru: "7 ночей", en: "7 nights", uz: "7 tun" },
+    days: { ru: "8 дней", en: "8 days", uz: "8 kun" },
+    image: "/Borjomi.jpg",
     description: {
       ru: "Лечебный тур в прекрасном Боржоми. Насладитесь уединением с природой и оздоровительными процедурами.",
       en: "Healing tour in beautiful Borjomi. Enjoy solitude with nature and wellness treatments.",
+      uz: "Go'zal Borjomida davolanish turi. Tabiat bilan yolg'izlikdan va sog'lomlashtirish muolajalaridan bahramand bo'ling.",
     },
     included: {
       ru: [
@@ -157,6 +193,12 @@ export const tours: Tour[] = [
         "Transfers throughout the route",
         "Accommodation",
         "Three meals a day + treatment (as prescribed by a doctor)",
+      ],
+      uz: [
+        "Toshkent-Tbilisi-Toshkent to'g'ridan-to'g'ri aviachiptasi",
+        "Marshrut bo'ylab transferlar",
+        "Yashash",
+        "Uch mahal ovqatlanish + davolanish (shifokor ko'rsatmasi bo'yicha)",
       ],
     },
     extras: {
@@ -172,22 +214,28 @@ export const tours: Tour[] = [
         "Metabolic disorders (diabetes, obesity)",
         "Diseases of the kidneys, respiratory organs, and musculoskeletal system",
       ],
+      uz: [
+        "Oshqozon-ichak traktining surunkali kasalliklari",
+        "Jigar va o't yo'llari kasalliklari",
+        "Modda almashinuvining buzilishi (qandli diabet, semizlik)",
+        "Buyrak, nafas olish a'zolari va tayanch-harakat tizimi kasalliklari",
+      ],
     },
-    hotels: { ru: [], en: [] },
+    hotels: { ru: [], en: [], uz: [] },
     category: "foreign",
   },
   {
     slug: "wonders-of-georgia",
-    title: { ru: "Чудеса Грузии", en: "Wonders of Georgia" },
-    country: { ru: "Грузия", en: "Georgia" },
+    title: { ru: "Чудеса Грузии", en: "Wonders of Georgia", uz: "Gruziya mo'jizalari" },
+    country: { ru: "Грузия", en: "Georgia", uz: "Gruziya" },
     price: "от 629$ / from $629",
-    nights: { ru: "6 ночей", en: "6 nights" },
-    days: { ru: "7 дней", en: "7 days" },
-    image:
-      "https://images.unsplash.com/photo-1552832230-c0197dd311b5?auto=format&fit=crop&w=1200&q=80",
+    nights: { ru: "6 ночей", en: "6 nights", uz: "6 tun" },
+    days: { ru: "7 дней", en: "7 days", uz: "7 kun" },
+    image: "/georgia.jpg",
     description: {
       ru: "Лучшая идея для подарка родителям — путешествие в колоритную Грузию. Свежий воздух, горы, чёрное море, прекрасные природные пейзажи и богатая история.",
       en: "The best gift idea for parents — a trip to colorful Georgia. Fresh air, mountains, the Black Sea, beautiful natural landscapes, and rich history.",
+      uz: "Ota-onalar uchun eng yaxshi sovg'a — jozibador Gruziyaga sayohat. Toza havo, tog'lar, Qora dengiz, go'zal tabiat manzaralari va boy tarix.",
     },
     included: {
       ru: [
@@ -206,6 +254,14 @@ export const tours: Tour[] = [
         "Medical insurance",
         "Sightseeing tours",
       ],
+      uz: [
+        "Toshkent-Tbilisi, Batumi-Toshkent qulay aviaparvozi",
+        "Marshrut bo'ylab transferlar",
+        "4* mehmonxonalarda yashash",
+        "Nonushta asosida ovqatlanish",
+        "Tibbiy sug'urta",
+        "Ekskursiyalar",
+      ],
     },
     extras: {
       ru: [
@@ -214,22 +270,28 @@ export const tours: Tour[] = [
         "Обзорная по Батуми",
       ],
       en: ["Tbilisi city tour", "Visit to Borjomi park", "Batumi city tour"],
+      uz: [
+        "Tbilisi bo'ylab ekskursiya",
+        "Borjomi bog'iga tashrif",
+        "Batumi bo'ylab ekskursiya",
+      ],
     },
-    hotels: { ru: [], en: [] },
+    hotels: { ru: [], en: [], uz: [] },
     category: "foreign",
   },
   {
     slug: "trabzon-batumi",
-    title: { ru: "Трабзон + Батуми", en: "Trabzon + Batumi" },
-    country: { ru: "Турция + Грузия", en: "Turkey + Georgia" },
+    title: { ru: "Трабзон + Батуми", en: "Trabzon + Batumi", uz: "Trabzon + Batumi" },
+    country: { ru: "Турция + Грузия", en: "Turkey + Georgia", uz: "Turkiya + Gruziya" },
     price: "от 760$ / from $760",
-    nights: { ru: "Трабзон 5н + Батуми 2н", en: "Trabzon 5n + Batumi 2n" },
-    days: { ru: "8 дней", en: "8 days" },
+    nights: { ru: "Трабзон 5н + Батуми 2н", en: "Trabzon 5n + Batumi 2n", uz: "Trabzon 5k + Batumi 2k" },
+    days: { ru: "8 дней", en: "8 days", uz: "8 kun" },
     image:
       "https://images.unsplash.com/photo-1520175480921-4edfa2983e0f?auto=format&fit=crop&w=1200&q=80",
     description: {
       ru: "Турция + Грузия в одном туре. Уникальная возможность посетить две страны за одну поездку с насыщенной экскурсионной программой.",
       en: "Turkey + Georgia in one tour. A unique opportunity to visit two countries in one trip with a rich excursion program.",
+      uz: "Turkiya + Gruziya bir turda. Bir safarda ikki davlatni boy ekskursiya dasturi bilan ko'rishning noyob imkoniyati.",
     },
     included: {
       ru: [
@@ -248,6 +310,14 @@ export const tours: Tour[] = [
         "Medical insurance",
         "Excursions",
       ],
+      uz: [
+        "Toshkent-Batumi-Toshkent aviachiptasi",
+        "Dastur bo'yicha transferlar",
+        "4* mehmonxonalarda yashash",
+        "BB ovqatlanish",
+        "Tibbiy sug'urta",
+        "Ekskursiyalar",
+      ],
     },
     extras: {
       ru: [
@@ -264,22 +334,30 @@ export const tours: Tour[] = [
         "Uzungol, Sumela Monastery, Karaca Cave",
         "Batumi city tour",
       ],
+      uz: [
+        "Trabzon bo'ylab ekskursiya",
+        "Kuzalan tabiat bog'i",
+        "Go'ksu travertinlari",
+        "Uzungol, Sumela monastiri, Karaja g'ori",
+        "Batumi bo'ylab ekskursiya",
+      ],
     },
-    hotels: { ru: [], en: [] },
+    hotels: { ru: [], en: [], uz: [] },
     category: "foreign",
   },
   {
     slug: "vietnam",
-    title: { ru: "Вьетнам", en: "Vietnam" },
-    country: { ru: "Вьетнам", en: "Vietnam" },
+    title: { ru: "Вьетнам", en: "Vietnam", uz: "Vyetnam" },
+    country: { ru: "Вьетнам", en: "Vietnam", uz: "Vyetnam" },
     price: "от 826$ / from $826",
-    nights: { ru: "7 ночей", en: "7 nights" },
-    days: { ru: "8 дней", en: "8 days" },
+    nights: { ru: "7 ночей", en: "7 nights", uz: "7 tun" },
+    days: { ru: "8 дней", en: "8 days", uz: "8 kun" },
     image:
       "https://images.unsplash.com/photo-1528127269322-539801943592?auto=format&fit=crop&w=1200&q=80",
     description: {
       ru: "Незабываемый отдых на побережье Вьетнама. Нячанг — жемчужина Южно-Китайского моря с белоснежными пляжами и тёплым океаном.",
       en: "Unforgettable vacation on the coast of Vietnam. Nha Trang is the pearl of the South China Sea with snow-white beaches and a warm ocean.",
+      uz: "Vyetnam sohilida unutilmas hordiq. Nyachang — oppoq qumli plyajlari va iliq okeani bilan Janubiy Xitoy dengizining marvarididir.",
     },
     included: {
       ru: [
@@ -293,6 +371,12 @@ export const tours: Tour[] = [
         "Accommodation",
         "Transfers",
         "Medical insurance",
+      ],
+      uz: [
+        "Toshkent-Nyachang-Toshkent aviachiptasi (Centrum Air)",
+        "Yashash",
+        "Transferlar",
+        "Tibbiy sug'urta",
       ],
     },
     hotels: {
@@ -320,21 +404,33 @@ export const tours: Tour[] = [
         "VINPEARL EMPIRE NHA TRANG 5*",
         "Vinpearl Beachfront Nha Trang 5*",
       ],
+      uz: [
+        "Crown Nguyen Hoang Hotel 4*",
+        "Ivy Hotel Nha Trang 3*",
+        "SORIA MAJESTIC HOTEL 4*",
+        "Imperial Hotel Nha Trang 4*",
+        "NHA TRANG PALACE HOTEL 4*",
+        "COSTABELLA RESORT 5*",
+        "Regalia Gold Nha Trang 5*",
+        "LIBERTY CENTRAL NHA TRANG HOTEL 4*",
+        "VINPEARL EMPIRE NHA TRANG 5*",
+        "Vinpearl Beachfront Nha Trang 5*",
+      ],
     },
     category: "foreign",
   },
   {
     slug: "wonders-of-azerbaijan",
-    title: { ru: "Чудеса Азербайджана", en: "Wonders of Azerbaijan" },
-    country: { ru: "Азербайджан", en: "Azerbaijan" },
+    title: { ru: "Чудеса Азербайджана", en: "Wonders of Azerbaijan", uz: "Ozarbayjon mo'jizalari" },
+    country: { ru: "Азербайджан", en: "Azerbaijan", uz: "Ozarbayjon" },
     price: "от 600$ / from $600",
-    nights: { ru: "7 ночей", en: "7 nights" },
-    days: { ru: "8 дней", en: "8 days" },
-    image:
-      "https://images.unsplash.com/photo-1528127269322-539801943592?auto=format&fit=crop&w=1200&q=80",
+    nights: { ru: "7 ночей", en: "7 nights", uz: "7 tun" },
+    days: { ru: "8 дней", en: "8 days", uz: "8 kun" },
+    image: "/baku.jpg",
     description: {
       ru: "Экскурсионные туры на 7 ночей в Азербайджан! История, шоппинг и яркие эмоции — всё в одном туре!",
       en: "Excursion tours for 7 nights to Azerbaijan! History, shopping, and vivid emotions — all in one tour!",
+      uz: "Ozarbayjonga 7 tunlik ekskursiya turlari! Tarix, shopping va yorqin his-tuyg'ular — barchasi bir turda!",
     },
     included: {
       ru: [
@@ -353,6 +449,14 @@ export const tours: Tour[] = [
         "Transport services",
         "Insurance",
       ],
+      uz: [
+        "Toshkent-Boku-Toshkent aviachiptasi",
+        "Mehmonxonada yashash",
+        "Ekskursiyalar",
+        "Rus tilida so'zlashuvchi gid xizmati",
+        "Transport xizmati",
+        "Sug'urta",
+      ],
     },
     route: {
       ru: [
@@ -363,22 +467,27 @@ export const tours: Tour[] = [
         "Baku — Gobustan — Shamakhi — Ismayilli",
         "Baku — Absheron — Gabala — Sheki",
       ],
+      uz: [
+        "Boku — Qobuston — Shamaxa — Ismoilli",
+        "Boku — Absheron — Qabala — Shaki",
+      ],
     },
-    hotels: { ru: [], en: [] },
+    hotels: { ru: [], en: [], uz: [] },
     category: "foreign",
   },
   {
     slug: "maldives",
-    title: { ru: "Мальдивы", en: "Maldives" },
-    country: { ru: "Мальдивы", en: "Maldives" },
+    title: { ru: "Мальдивы", en: "Maldives", uz: "Maldiv orollari" },
+    country: { ru: "Мальдивы", en: "Maldives", uz: "Maldiv orollari" },
     price: "от 1713$ / from $1713",
-    nights: { ru: "7 ночей", en: "7 nights" },
-    days: { ru: "8 дней", en: "8 days" },
+    nights: { ru: "7 ночей", en: "7 nights", uz: "7 tun" },
+    days: { ru: "8 дней", en: "8 days", uz: "8 kun" },
     image:
       "https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&fit=crop&w=1200&q=80",
     description: {
       ru: "Райский отдых на Мальдивских островах. Бирюзовые воды, белоснежные пляжи и виллы над водой — мечта, которая становится реальностью.",
       en: "Paradise vacation in the Maldives. Turquoise waters, snow-white beaches, and overwater villas — a dream that becomes a reality.",
+      uz: "Maldiv orollarida jannatmonand hordiq. Firuza rang suvlar, oppoq qumli plyajlar va suv ustidagi villalar — haqiqatga aylanadigan orzu.",
     },
     included: {
       ru: [
@@ -394,6 +503,13 @@ export const tours: Tour[] = [
         "Meals according to the chosen concept",
         "Transfer airport — hotel — airport",
         "Medical insurance",
+      ],
+      uz: [
+        "Toshkent — Male — Toshkent to'g'ridan-to'g'ri aviaparvozi",
+        "Yashash",
+        "Tanlangan konsepsiya bo'yicha ovqatlanish",
+        "Aeroport — mehmonxona — aeroport transferi",
+        "Tibbiy sug'urta",
       ],
     },
     hotels: {
@@ -417,21 +533,32 @@ export const tours: Tour[] = [
         "Saii Lagoon Maldives 5*",
         "Hard Rock Hotel Maldives 5*",
       ],
+      uz: [
+        "Malahini Kuda Bandos 5*",
+        "Fihalhohi Island Resort 4*",
+        "Kuredu Island Resort 4*",
+        "Centara Ras Fushi Resort & Spa 4*",
+        "Holiday Inn Resort Kandooma 5*",
+        "Kurumba Maldives 5*",
+        "Saii Lagoon Maldives 5*",
+        "Hard Rock Hotel Maldives 5*",
+      ],
     },
     category: "foreign",
   },
   {
     slug: "phuket-thailand",
-    title: { ru: "Пхукет, Таиланд", en: "Phuket, Thailand" },
-    country: { ru: "Таиланд", en: "Thailand" },
+    title: { ru: "Пхукет, Таиланд", en: "Phuket, Thailand", uz: "Pxuket, Tailand" },
+    country: { ru: "Таиланд", en: "Thailand", uz: "Tailand" },
     price: "от 830$ / from $830",
-    nights: { ru: "7 ночей", en: "7 nights" },
-    days: { ru: "8 дней", en: "8 days" },
+    nights: { ru: "7 ночей", en: "7 nights", uz: "7 tun" },
+    days: { ru: "8 дней", en: "8 days", uz: "8 kun" },
     image:
       "https://images.unsplash.com/photo-1589394815804-964ed0be2eb5?auto=format&fit=crop&w=1200&q=80",
     description: {
       ru: "Пхукет — это райские уголки с белоснежным песком, кокосовыми пальмами, теплым морем и ласковым солнцем.",
       en: "Phuket is a paradise with snow-white sand, coconut palms, warm sea, and gentle sun.",
+      uz: "Pxuket — bu oppoq qumlar, kokos palmalari, iliq dengiz va mayin quyoshli jannatmonand go'shadir.",
     },
     included: {
       ru: [
@@ -445,6 +572,12 @@ export const tours: Tour[] = [
         "Transfers",
         "Accommodation",
         "Medical insurance",
+      ],
+      uz: [
+        "Toshkent — Pxuket — Toshkent to'g'ridan-to'g'ri aviaparvozi",
+        "Transferlar",
+        "Yashash",
+        "Tibbiy sug'urta",
       ],
     },
     hotels: {
@@ -466,6 +599,23 @@ export const tours: Tour[] = [
         "VERANDA RESORT PHUKET 5*",
       ],
       en: [
+        "SERENEBURI PATONG HOTEL 3*",
+        "FRUTTA BOUTIQUE HOTEL 3*",
+        "DIVA BOUTIQUE, HALAL HOTEL 3*",
+        "ZEPHYR GRAND, HALAL HOTEL 3*",
+        "LAE LAY SUITES 3*",
+        "MAIKHAO HOTEL 4*",
+        "THE PALMS KAMALA 4*",
+        "CHABANA KAMALA HOTEL 4*",
+        "MA DOO BUA 4*",
+        "LAYA RESORT PHUKET ISLAND 4*",
+        "WYNDHAM LA VITA PHUKET 5*",
+        "FISHERMEN'S HARBOUR URBAN RESORT 5*",
+        "MARINA GALLERY RESORT KACHA KALIM BAY 5*",
+        "KORA BEACH RESORT PHUKET 5*",
+        "VERANDA RESORT PHUKET 5*",
+      ],
+      uz: [
         "SERENEBURI PATONG HOTEL 3*",
         "FRUTTA BOUTIQUE HOTEL 3*",
         "DIVA BOUTIQUE, HALAL HOTEL 3*",
@@ -487,16 +637,16 @@ export const tours: Tour[] = [
   },
   {
     slug: "sharm-el-sheikh-egypt",
-    title: { ru: "Шарм-Эль-Шейх, Египет", en: "Sharm El-Sheikh, Egypt" },
-    country: { ru: "Египет", en: "Egypt" },
+    title: { ru: "Шарм-Эль-Шейх, Египет", en: "Sharm El-Sheikh, Egypt", uz: "Sharm-el-Sheyx, Misr" },
+    country: { ru: "Египет", en: "Egypt", uz: "Misr" },
     price: "от 590$ / from $590",
-    nights: { ru: "7 ночей", en: "7 nights" },
-    days: { ru: "8 дней", en: "8 days" },
-    image:
-      "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=1200&q=80",
+    nights: { ru: "7 ночей", en: "7 nights", uz: "7 tun" },
+    days: { ru: "8 дней", en: "8 days", uz: "8 kun" },
+    image: "/sharm.jpg",
     description: {
       ru: "Весна — лучший сезон, чтобы полететь на Красное море. Великолепные коралловые рифы, тёплое солнце и комфортабельные отели all inclusive.",
       en: "Spring is the best season to fly to the Red Sea. Magnificent coral reefs, warm sun, and comfortable all-inclusive hotels.",
+      uz: "Bahor — Qizil dengizga uchish uchun eng yaxshi mavsum. Ajoyib marjon riflari, iliq quyosh va shinam \"all inclusive\" mehmonxonalari.",
     },
     included: {
       ru: [
@@ -514,6 +664,14 @@ export const tours: Tour[] = [
         "ALL INCLUSIVE meals",
         "Medical insurance",
         "Luggage 20 kg + 5 kg cabin baggage",
+      ],
+      uz: [
+        "Toshkent — Sharm-el-Sheyx — Toshkent aviachiptasi",
+        "Transfer",
+        "Yashash",
+        "ALL INCLUSIVE ovqatlanish",
+        "Tibbiy sug'urta",
+        "20 kg bagaj + 5 kg qo'l yuki",
       ],
     },
     hotels: {
@@ -533,6 +691,21 @@ export const tours: Tour[] = [
         "RIXOS SHARM EL SHEIKH (18+) 5*",
       ],
       en: [
+        "PANORAMA NAAMA HEIGHTS 4*",
+        "SHARMING INN 4*",
+        "AMARINA SUN RESORT & AQUA PARK 4*",
+        "AMWAJ OYOUN RESORT & SPA 4*",
+        "Invidia Coral Beach Tiran 5*",
+        "Albatros Golf Beach Resort 5*",
+        "The Grand Hotel Sharm El Sheikh 5*",
+        "Pickalbatros Royal Moderna Resort 5*",
+        "ALBATROS LAGUNA VISTA BEACH 5*",
+        "JAZ MIRABEL CLUB 5*",
+        "MONTE CARLO SHARM RESORT & SPA 5*",
+        "RIXOS RADAMIS SHARM EL SHEIKH 5*",
+        "RIXOS SHARM EL SHEIKH (18+) 5*",
+      ],
+      uz: [
         "PANORAMA NAAMA HEIGHTS 4*",
         "SHARMING INN 4*",
         "AMARINA SUN RESORT & AQUA PARK 4*",
